@@ -42,7 +42,7 @@ Kristiania University College, Bergen - [View courses and results](https://githu
 ### Currently
 
 - Studying and building out this portfolio
-- Next up: AZ-900 and SC-900
+- Actively working towards SAL1 certification from TryHackMe
 
 ---
 
